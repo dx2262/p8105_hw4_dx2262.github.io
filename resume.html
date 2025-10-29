@@ -1,0 +1,630 @@
+<!DOCTYPE html>
+
+<html>
+
+<head>
+
+<meta charset="utf-8" />
+<meta name="generator" content="pandoc" />
+<meta http-equiv="X-UA-Compatible" content="IE=EDGE" />
+
+
+
+
+<title>Resume</title>
+
+<script src="site_libs/header-attrs-2.29/header-attrs.js"></script>
+<script src="site_libs/jquery-3.6.0/jquery-3.6.0.min.js"></script>
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<link href="site_libs/bootstrap-3.3.5/css/cerulean.min.css" rel="stylesheet" />
+<script src="site_libs/bootstrap-3.3.5/js/bootstrap.min.js"></script>
+<script src="site_libs/bootstrap-3.3.5/shim/html5shiv.min.js"></script>
+<script src="site_libs/bootstrap-3.3.5/shim/respond.min.js"></script>
+<style>h1 {font-size: 34px;}
+       h1.title {font-size: 38px;}
+       h2 {font-size: 30px;}
+       h3 {font-size: 24px;}
+       h4 {font-size: 18px;}
+       h5 {font-size: 16px;}
+       h6 {font-size: 12px;}
+       code {color: inherit; background-color: rgba(0, 0, 0, 0.04);}
+       pre:not([class]) { background-color: white }</style>
+<script src="site_libs/navigation-1.1/tabsets.js"></script>
+<link href="site_libs/highlightjs-9.12.0/default.css" rel="stylesheet" />
+<script src="site_libs/highlightjs-9.12.0/highlight.js"></script>
+<link href="site_libs/font-awesome-6.5.2/css/all.min.css" rel="stylesheet" />
+<link href="site_libs/font-awesome-6.5.2/css/v4-shims.min.css" rel="stylesheet" />
+
+<style type="text/css">
+  code{white-space: pre-wrap;}
+  span.smallcaps{font-variant: small-caps;}
+  span.underline{text-decoration: underline;}
+  div.column{display: inline-block; vertical-align: top; width: 50%;}
+  div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+  ul.task-list{list-style: none;}
+    </style>
+
+<style type="text/css">code{white-space: pre;}</style>
+<script type="text/javascript">
+if (window.hljs) {
+  hljs.configure({languages: []});
+  hljs.initHighlightingOnLoad();
+  if (document.readyState && document.readyState === "complete") {
+    window.setTimeout(function() { hljs.initHighlighting(); }, 0);
+  }
+}
+</script>
+
+
+
+
+
+
+
+
+
+<style type = "text/css">
+.main-container {
+  max-width: 940px;
+  margin-left: auto;
+  margin-right: auto;
+}
+img {
+  max-width:100%;
+}
+.tabbed-pane {
+  padding-top: 12px;
+}
+.html-widget {
+  margin-bottom: 20px;
+}
+button.code-folding-btn:focus {
+  outline: none;
+}
+summary {
+  display: list-item;
+}
+details > summary > p:only-child {
+  display: inline;
+}
+pre code {
+  padding: 0;
+}
+</style>
+
+
+<style type="text/css">
+.dropdown-submenu {
+  position: relative;
+}
+.dropdown-submenu>.dropdown-menu {
+  top: 0;
+  left: 100%;
+  margin-top: -6px;
+  margin-left: -1px;
+  border-radius: 0 6px 6px 6px;
+}
+.dropdown-submenu:hover>.dropdown-menu {
+  display: block;
+}
+.dropdown-submenu>a:after {
+  display: block;
+  content: " ";
+  float: right;
+  width: 0;
+  height: 0;
+  border-color: transparent;
+  border-style: solid;
+  border-width: 5px 0 5px 5px;
+  border-left-color: #cccccc;
+  margin-top: 5px;
+  margin-right: -10px;
+}
+.dropdown-submenu:hover>a:after {
+  border-left-color: #adb5bd;
+}
+.dropdown-submenu.pull-left {
+  float: none;
+}
+.dropdown-submenu.pull-left>.dropdown-menu {
+  left: -100%;
+  margin-left: 10px;
+  border-radius: 6px 0 6px 6px;
+}
+</style>
+
+<script type="text/javascript">
+// manage active state of menu based on current page
+$(document).ready(function () {
+  // active menu anchor
+  href = window.location.pathname
+  href = href.substr(href.lastIndexOf('/') + 1)
+  if (href === "")
+    href = "index.html";
+  var menuAnchor = $('a[href="' + href + '"]');
+
+  // mark the anchor link active (and if it's in a dropdown, also mark that active)
+  var dropdown = menuAnchor.closest('li.dropdown');
+  if (window.bootstrap) { // Bootstrap 4+
+    menuAnchor.addClass('active');
+    dropdown.find('> .dropdown-toggle').addClass('active');
+  } else { // Bootstrap 3
+    menuAnchor.parent().addClass('active');
+    dropdown.addClass('active');
+  }
+
+  // Navbar adjustments
+  var navHeight = $(".navbar").first().height() + 15;
+  var style = document.createElement('style');
+  var pt = "padding-top: " + navHeight + "px; ";
+  var mt = "margin-top: -" + navHeight + "px; ";
+  var css = "";
+  // offset scroll position for anchor links (for fixed navbar)
+  for (var i = 1; i <= 6; i++) {
+    css += ".section h" + i + "{ " + pt + mt + "}\n";
+  }
+  style.innerHTML = "body {" + pt + "padding-bottom: 40px; }\n" + css;
+  document.head.appendChild(style);
+});
+</script>
+
+<!-- tabsets -->
+
+<style type="text/css">
+.tabset-dropdown > .nav-tabs {
+  display: inline-table;
+  max-height: 500px;
+  min-height: 44px;
+  overflow-y: auto;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+}
+
+.tabset-dropdown > .nav-tabs > li.active:before, .tabset-dropdown > .nav-tabs.nav-tabs-open:before {
+  content: "\e259";
+  font-family: 'Glyphicons Halflings';
+  display: inline-block;
+  padding: 10px;
+  border-right: 1px solid #ddd;
+}
+
+.tabset-dropdown > .nav-tabs.nav-tabs-open > li.active:before {
+  content: "\e258";
+  font-family: 'Glyphicons Halflings';
+  border: none;
+}
+
+.tabset-dropdown > .nav-tabs > li.active {
+  display: block;
+}
+
+.tabset-dropdown > .nav-tabs > li > a,
+.tabset-dropdown > .nav-tabs > li > a:focus,
+.tabset-dropdown > .nav-tabs > li > a:hover {
+  border: none;
+  display: inline-block;
+  border-radius: 4px;
+  background-color: transparent;
+}
+
+.tabset-dropdown > .nav-tabs.nav-tabs-open > li {
+  display: block;
+  float: none;
+}
+
+.tabset-dropdown > .nav-tabs > li {
+  display: none;
+}
+</style>
+
+<!-- code folding -->
+
+
+
+
+</head>
+
+<body>
+
+
+<div class="container-fluid main-container">
+
+
+
+
+<div class="navbar navbar-default  navbar-fixed-top" role="navigation">
+  <div class="container">
+    <div class="navbar-header">
+      <button type="button" class="navbar-toggle collapsed" data-toggle="collapse" data-bs-toggle="collapse" data-target="#navbar" data-bs-target="#navbar">
+        <span class="icon-bar"></span>
+        <span class="icon-bar"></span>
+        <span class="icon-bar"></span>
+      </button>
+      <a class="navbar-brand" href="index.html">Home</a>
+    </div>
+    <div id="navbar" class="navbar-collapse collapse">
+      <ul class="nav navbar-nav">
+        
+      </ul>
+      <ul class="nav navbar-nav navbar-right">
+        <li>
+  <a href="problem_2.html">Problem 2</a>
+</li>
+<li>
+  <a href="resume.html">Resume</a>
+</li>
+<li>
+  <a href="recreation.html">Portfolio</a>
+</li>
+<li>
+  <a href="photo.html">
+    <span class="fa fa-solid fa-photo-film"></span>
+     
+  </a>
+</li>
+<li>
+  <a href="mailto:&lt;dx2262@cumc.columbia.edu&gt;">
+    <span class="fa fa-envelope fa-lg"></span>
+     
+  </a>
+</li>
+<li>
+  <a href="http://github.com/dx2262/">
+    <span class="fa fa-github fa-lg"></span>
+     
+  </a>
+</li>
+      </ul>
+    </div><!--/.nav-collapse -->
+  </div><!--/.container -->
+</div><!--/.navbar -->
+
+<div id="header">
+
+
+
+<h1 class="title toc-ignore">Resume</h1>
+
+</div>
+
+
+<div id="education" class="section level2">
+<h2><strong>Education</strong></h2>
+<div id="columbia-university-irving-medical-center-cuimc"
+class="section level4">
+<h4>Columbia University Irving Medical Center (CUIMC)</h4>
+<div style="display: flex; justify-content: space-between;">
+<div>
+Master’s Degree in Biostatistics
+</div>
+<div>
+Sept. 2025–May 2027 (Expected)
+</div>
+</div>
+<p>GPA: TBD <br></p>
+</div>
+<div id="university-of-maryland-college-park-umd"
+class="section level4">
+<h4>University of Maryland, College Park (UMD)</h4>
+<div style="display: flex; justify-content: space-between;">
+<div>
+Dual Bachelor’s Degrees in Mathematics &amp; Agricultural and Resource
+Economics
+</div>
+<div>
+Sept. 2023-Aug. 2025
+</div>
+</div>
+<p>GPA: 3.84/4.0 <br> Awards: Ray Murray Academic Scholarship
+(2023-2024, 2024-2025)</p>
+</div>
+<div id="china-agricultural-university-cau" class="section level4">
+<h4>China Agricultural University (CAU)</h4>
+<div style="display: flex; justify-content: space-between;">
+<div>
+Bachelor of Science in Agricultural Economics
+</div>
+<div>
+Sept. 2021-Jun. 2023
+</div>
+</div>
+<p>GPA: 3.92/4.0 <br> Awards: First-Class Scholarship for Academic
+Excellence (2021-2022), National Scholarship (2021-2022)</p>
+</div>
+</div>
+<div id="research-experience" class="section level2">
+<h2><strong>Research Experience</strong></h2>
+<div id="willingness-to-donate-for-endangered-animals-in-china"
+class="section level4">
+<h4>Willingness to Donate for Endangered Animals in China</h4>
+<div style="display: flex; justify-content: space-between;">
+<div>
+Independent Research
+</div>
+<div>
+Jul. 2024-Oct.2024
+</div>
+</div>
+<ul>
+<li>Conducted a literature review on conservation fundraising, public
+attitudes toward endangered species, and economic models of donation
+behavior in developed countries.</li>
+<li>Designed a questionnaire to assess public willingness to donate to
+endangered animal protection efforts in China, with a focus on key
+factors influencing donation behavior, such as environmental awareness
+and socioeconomic status.</li>
+<li>Collected 200 raw data responses through Credamo from participants
+with diverse demographics.</li>
+<li>Used OLS regression and other relevant statistical models in Python
+to analyze the determinants of willingness to donate, provided practical
+recommendations for improving conservation fundraising strategies in
+China.</li>
+</ul>
+</div>
+<div
+id="does-the-influx-of-people-and-sunscreen-use-during-spring-break-affect-coastal-cities-water-pollution"
+class="section level4">
+<h4>Does the Influx of People and Sunscreen Use During Spring Break
+Affect Coastal Cities’ Water Pollution?</h4>
+<div style="display: flex; justify-content: space-between;">
+<div>
+Group Research
+</div>
+<div>
+Mar. 2024-May 2024
+</div>
+</div>
+<ul>
+<li>Examined the effects of high levels of sunscreen ingredients
+(specifically avobenzone and octocrylene) on water contamination during
+spring break.</li>
+<li>Applied data mining and cleaning techniques in R to analyze data
+collected from the National Water Quality Monitoring Council over the
+past 32 years to explore the relationships between spring break,
+tourism, and water quality.</li>
+<li>Concluded that the avobenzone levels in March were similar to those
+in other months, while other investigated chemicals increased
+significantly in the summer but not noticeably during spring break.</li>
+</ul>
+</div>
+<div
+id="research-on-the-influence-of-food-prices-on-childrens-malnutrition"
+class="section level4">
+<h4>Research on the Influence of Food Prices on Children’s
+Malnutrition</h4>
+<div style="display: flex; justify-content: space-between;">
+<div>
+Independent Research
+</div>
+<div>
+Sept. 2023-Nov. 2023
+</div>
+</div>
+<ul>
+<li>Investigated the impact of food price variability on dietary and
+nutritional outcomes for children in food deficit countries.</li>
+<li>Applied time series analysis and forecasting of food CPI index to
+multiple countries, and selected those countries with stationary CPI
+behavior using the Augmented Dicky-Fuller test.</li>
+<li>Analyzed pairwise relationships between the food CPI index, the
+minimum-caloric intake series, and the stunting rate series using linear
+regression, the Granger causality test and the Johansen cointegration
+test.</li>
+<li>Found robust yet complex relationships between rising food prices,
+child stunting, and minimum dietary energy requirements in different
+countries, while the variability in food prices alone is insufficient to
+explain changes in children’s malnutrition status.</li>
+<li>Drafted a research paper, which was published at the 2024 3rd
+International Forum on Mathematical Statistics, Physical Sciences and
+Telecommunication System (IFMPT 2024).</li>
+</ul>
+</div>
+<div
+id="study-on-baltimore-police-department-officers-salaries-for-the-fiscal-year-2017"
+class="section level4">
+<h4>Study on Baltimore Police Department Officers’ Salaries for the
+Fiscal Year 2017</h4>
+<div style="display: flex; justify-content: space-between;">
+<div>
+Group Research
+</div>
+<div>
+Sept. 2023-Dec. 2023
+</div>
+</div>
+<ul>
+<li>Employed advanced statistical sampling techniques, including simple
+random sampling, unequal probability design, auxiliary data, stratified
+sampling, systematic sampling, two-stage sampling, and double sampling,
+to examine the impact of police salaries on police effectiveness.</li>
+<li>Selected and cleaned a dataset from the Baltimore City Employee
+Salaries, processing 154,187 pieces of data from fiscal years 2011-2022;
+Created a new dataset of 749 observations by specifying employees in
+police officer roles, focusing on fiscal year 2017, and filtering
+officers hired between 2006-2017.</li>
+<li>Identified the most effective estimators to minimize the estimated
+variance, including Repeated Systematic Sampling of an Ordered
+Population, Stratified Random Sampling with Optimum Allocation,
+Stratified Random Sampling with Proportional Allocation, and the Linear
+Regression Estimator.</li>
+<li>Concluded that police salaries in Baltimore exceed the city average,
+which potentially motivates individuals to pursue careers in law
+enforcement, thereby enhancing public safety measures.</li>
+</ul>
+</div>
+<div
+id="monetizing-carbon-emission-externalities-from-chinas-maize-import"
+class="section level4">
+<h4>Monetizing Carbon Emission Externalities from China’s Maize
+Import</h4>
+<div style="display: flex; justify-content: space-between;">
+<div>
+Group Leader in the Undergraduate Research Program
+</div>
+<div>
+Nov. 2022-May 2023
+</div>
+</div>
+<ul>
+<li>Led a team of four to investigate the disparity in selling prices
+and greenhouse gas emissions (converted to monetary values) between
+domestically produced and imported maize in China during production and
+transportation stages to evaluate whether the food prices account for
+environmental costs.</li>
+<li>Applied life-cycle assessment to calculate emission factors,
+estimate the carbon footprints from both production and transportation
+activities, and then convert these emissions into monetary values.</li>
+<li>Discovered that a.) China imports over 1×10^9 kg of maize-related
+carbon equivalent annually; b.) Some partner countries (e.g., Chile,
+Germany) have higher environmental and economic costs; c.) The carbon
+cost of imported maize is significantly higher, estimated at 1,000 times
+the price scale; d.) The production process is a greater source of
+carbon emissions compared to long-distance shipping.</li>
+<li>Drafted a research paper as the first author.</li>
+</ul>
+</div>
+</div>
+<div id="competition-experience" class="section level2">
+<h2><strong>Competition Experience</strong></h2>
+<div id="mathematical-contest-in-modeling-mcm" class="section level4">
+<h4>Mathematical Contest in Modeling (MCM)</h4>
+<div style="display: flex; justify-content: space-between;">
+<div>
+Group Leader
+</div>
+<div>
+Feb. 2024
+</div>
+</div>
+<ul>
+<li>Reviewed 11 pieces of literature on lamprey sex ratios and fish
+populations and visualized their dynamic interactions with the ecosystem
+using an interlocking web model.</li>
+<li>Analyzed time series data on fish populations preyed upon by
+lampreys in the Great Lakes using regression and Bayesian inference
+techniques, taking population, sex ratio, life cycle and distribution of
+lampreys into consideration.</li>
+<li>Discovered that a higher male-to-female sex ratio of lampreys is
+associated with a linear decrease in the populations of both lake
+whitefish and rainbow smelt.</li>
+<li>Developed two Gaussian models to analyze time-series data on
+Michigan Lake’s bottom water temperature and metamorphosis incidents to
+track trends over time.</li>
+<li>Investigated the impact of bottom water temperature on lamprey
+metamorphosis incidents by integrating logistic growth and thermal
+models and proposed a mathematical function to describe the
+relationship.</li>
+<li>Applied a sinusoidal model to assess the effects of various factors,
+including pathogens, water pH, bile acid, and fish parasites other than
+lampreys, on the changing sex ratio of lampreys.</li>
+</ul>
+</div>
+<div id="hic-industry-research-challenge" class="section level4">
+<h4>HIC Industry Research Challenge</h4>
+<div style="display: flex; justify-content: space-between;">
+<div>
+Team Member
+</div>
+<div>
+Nov. 2022
+</div>
+</div>
+<ul>
+<li>Employed SWOT, PEST and Porter’s Five Forces models to analyze the
+development trends in the skincare industry.</li>
+<li>Evaluated the feasibility of local skincare investments in China by
+assessing the market potential, competitive landscape, regulatory
+environment, and consumer behavior.</li>
+<li>Drafted a comprehensive analysis report that provided actionable
+insights to inform investment decisions.</li>
+</ul>
+</div>
+</div>
+<div id="professional-experience" class="section level2">
+<h2><strong>Professional Experience</strong></h2>
+<div id="sinolink-securities-co.-ltd." class="section level4">
+<h4>Sinolink Securities Co., Ltd.</h4>
+<div style="display: flex; justify-content: space-between;">
+<div>
+Investment Banking Department Intern
+</div>
+<div>
+Jun. 2023-Sept. 2023
+</div>
+</div>
+<ul>
+<li>Participated in a refinancing project for a listed technology
+company, contributing to drafting documents such as the prospectus,
+underwriting agreement, and due diligence report, while reviewing the
+integrity records of the issuer and underwriter, and verifying data in
+response to inquiries.</li>
+<li>Managed the reconciliation statements of the client company and its
+subsidiaries for the first half of 2023, checked the issuer’s large bank
+transaction control sheet, and verified chronological accounts.</li>
+<li>Assisted in preparing a preliminary due diligence report for a
+client company:
+<ul>
+<li>Researched successful IPO cases in the Shanghai, Shenzhen, and the
+Science and Technology Innovation Boards over the past three years.</li>
+<li>Calculated the differences between the IPO approval rate and the
+real IPO approval rate.</li>
+<li>Drafted an A-share IPO market analysis report.</li>
+</ul></li>
+</ul>
+</div>
+</div>
+<div id="skills" class="section level2">
+<h2><strong>Skills</strong></h2>
+<p><strong>Computer</strong>: Proficient in R, Python, MATLAB, SAS, and
+Microsoft Office (Word, Excel and PowerPoint) <br>
+<strong>Languages</strong>: Native in Chinese, Proficient in English</p>
+<p>Go back to the <a href="index.html">homepage</a>.</p>
+</div>
+
+
+
+
+</div>
+
+<script>
+
+// add bootstrap table styles to pandoc tables
+function bootstrapStylePandocTables() {
+  $('tr.odd').parent('tbody').parent('table').addClass('table table-condensed');
+}
+$(document).ready(function () {
+  bootstrapStylePandocTables();
+});
+
+
+</script>
+
+<!-- tabsets -->
+
+<script>
+$(document).ready(function () {
+  window.buildTabsets("TOC");
+});
+
+$(document).ready(function () {
+  $('.tabset-dropdown > .nav-tabs > li').click(function () {
+    $(this).parent().toggleClass('nav-tabs-open');
+  });
+});
+</script>
+
+<!-- code folding -->
+
+
+<!-- dynamically load mathjax for compatibility with self-contained -->
+<script>
+  (function () {
+    var script = document.createElement("script");
+    script.type = "text/javascript";
+    script.src  = "https://mathjax.rstudio.com/latest/MathJax.js?config=TeX-AMS-MML_HTMLorMML";
+    document.getElementsByTagName("head")[0].appendChild(script);
+  })();
+</script>
+
+</body>
+</html>

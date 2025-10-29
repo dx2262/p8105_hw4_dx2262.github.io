@@ -1,0 +1,16 @@
+---
+title: "Photo"
+output: html_document
+---
+
+*NYC is a beautiful city.*
+<br>
+Here are some photographs I took in New York.
+
+![](images/IMG542.jpg)
+
+![](images/IMG543.jpg)
+
+![](images/IMG544.jpg)
+
+Go back to the [homepage](index.html).

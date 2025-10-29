@@ -1,0 +1,33 @@
+---
+title: "My Website"
+output: 
+  html_document:
+    toc: true
+    toc_float: true
+    theme: cerulean
+---
+
+# This is my awesome website
+
+![](images/IMG538.jpg)
+*This was me at the UMD campus, just got graduated. Cr. Yiran Jin*
+
+
+
+I’m a graduate student interested in environmental biostatistics and public health.
+I enjoy uncovering invisible connections — between data points, between people, and between what we do and the world we live in.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

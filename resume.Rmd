@@ -1,0 +1,174 @@
+---
+title: "Resume"
+output: html_document
+---
+
+## **Education**
+
+#### Columbia University Irving Medical Center (CUIMC)
+
+<div style="display: flex; justify-content: space-between;">
+  <div>Master’s Degree in Biostatistics</div>
+  <div>Sept. 2025–May 2027 (Expected)</div>
+</div>
+
+GPA: TBD <br>
+
+#### University of Maryland, College Park (UMD)                                                     
+
+<div style="display: flex; justify-content: space-between;">
+  <div>Dual Bachelor’s Degrees in Mathematics & Agricultural and Resource Economics</div>
+  <div>Sept. 2023-Aug. 2025</div>
+</div>
+
+GPA: 3.84/4.0 <br>
+Awards: Ray Murray Academic Scholarship (2023-2024, 2024-2025)
+
+
+#### China Agricultural University (CAU)
+
+<div style="display: flex; justify-content: space-between;">
+  <div>Bachelor of Science in Agricultural Economics</div>
+  <div>Sept. 2021-Jun. 2023</div>
+</div>
+
+GPA: 3.92/4.0 <br>
+Awards: First-Class Scholarship for Academic Excellence (2021-2022), National Scholarship (2021-2022)
+
+
+## **Research Experience**
+
+#### Willingness to Donate for Endangered Animals in China
+
+<div style="display: flex; justify-content: space-between;">
+  <div>Independent Research </div>
+  <div>Jul. 2024-Oct.2024</div>
+</div>
+
+- Conducted a literature review on conservation fundraising, public attitudes toward endangered species, and economic models of donation behavior in developed countries.
+- Designed a questionnaire to assess public willingness to donate to endangered animal protection efforts in China, with a focus on key factors influencing donation behavior, such as environmental awareness and socioeconomic status. 
+- Collected 200 raw data responses through Credamo from participants with diverse demographics.
+- Used OLS regression and other relevant statistical models in Python to analyze the determinants of willingness to donate, provided practical recommendations for improving conservation fundraising strategies in China.
+
+
+#### Does the Influx of People and Sunscreen Use During Spring Break Affect Coastal Cities’ Water Pollution?
+
+<div style="display: flex; justify-content: space-between;">
+  <div>Group Research </div>
+  <div>Mar. 2024-May 2024</div>
+</div>
+
+- Examined the effects of high levels of sunscreen ingredients (specifically avobenzone and octocrylene) on water contamination during spring break. 
+- Applied data mining and cleaning techniques in R to analyze data collected from the National Water Quality Monitoring Council over the past 32 years to explore the relationships between spring break, tourism, and water quality. 
+- Concluded that the avobenzone levels in March were similar to those in other months, while other investigated chemicals increased significantly in the summer but not noticeably during spring break.
+
+
+#### Research on the Influence of Food Prices on Children’s Malnutrition
+
+<div style="display: flex; justify-content: space-between;">
+  <div>Independent Research</div>
+  <div>Sept. 2023-Nov. 2023</div>
+</div>
+
+- Investigated the impact of food price variability on dietary and nutritional outcomes for children in food deficit countries.
+- Applied time series analysis and forecasting of food CPI index to multiple countries, and selected those countries with stationary CPI behavior using the Augmented Dicky-Fuller test.
+- Analyzed pairwise relationships between the food CPI index, the minimum-caloric intake series, and the stunting rate series using linear regression, the Granger causality test and the Johansen cointegration test. 
+- Found robust yet complex relationships between rising food prices, child stunting, and minimum dietary energy requirements in different countries, while the variability in food prices alone is insufficient to explain changes in children’s malnutrition status.
+- Drafted a research paper, which was published at the 2024 3rd International Forum on Mathematical Statistics, Physical Sciences and Telecommunication System (IFMPT 2024). 
+
+
+#### Study on Baltimore Police Department Officers’ Salaries for the Fiscal Year 2017
+
+<div style="display: flex; justify-content: space-between;">
+  <div>Group Research</div>
+  <div>Sept. 2023-Dec. 2023</div>
+</div>
+
+- Employed advanced statistical sampling techniques, including simple random sampling, unequal probability design, auxiliary data, stratified sampling, systematic sampling, two-stage sampling, and double sampling, to examine the impact of police salaries on police effectiveness.
+- Selected and cleaned a dataset from the Baltimore City Employee Salaries, processing 154,187 pieces of data from fiscal years 2011-2022; Created a new dataset of 749 observations by specifying employees in police officer roles, focusing on fiscal year 2017, and filtering officers hired between 2006-2017.
+- Identified the most effective estimators to minimize the estimated variance, including Repeated Systematic Sampling of an Ordered Population, Stratified Random Sampling with Optimum Allocation, Stratified Random Sampling with Proportional Allocation, and the Linear Regression Estimator.
+- Concluded that police salaries in Baltimore exceed the city average, which potentially motivates individuals to pursue careers in law enforcement, thereby enhancing public safety measures.
+
+
+#### Monetizing Carbon Emission Externalities from China’s Maize Import
+
+<div style="display: flex; justify-content: space-between;">
+  <div>Group Leader in the Undergraduate Research Program</div>
+  <div>Nov. 2022-May 2023</div>
+</div>
+
+- Led a team of four to investigate the disparity in selling prices and greenhouse gas emissions (converted to monetary values) between domestically produced and imported maize in China during production and transportation stages to evaluate whether the food prices account for environmental costs.
+- Applied life-cycle assessment to calculate emission factors, estimate the carbon footprints from both production and transportation activities, and then convert these emissions into monetary values. 
+- Discovered that a.) China imports over 1×10^9 kg of maize-related carbon equivalent annually; b.) Some partner countries (e.g., Chile, Germany) have higher environmental and economic costs; c.) The carbon cost of imported maize is significantly higher, estimated at 1,000 times the price scale; d.) The production process is a greater source of carbon emissions compared to long-distance shipping.
+- Drafted a research paper as the first author.
+
+
+
+## **Competition Experience**
+
+#### Mathematical Contest in Modeling (MCM) 
+
+<div style="display: flex; justify-content: space-between;">
+  <div>Group Leader</div>
+  <div>Feb. 2024</div>
+</div>
+
+- Reviewed 11 pieces of literature on lamprey sex ratios and fish populations and visualized their dynamic interactions with the ecosystem using an interlocking web model.
+- Analyzed time series data on fish populations preyed upon by lampreys in the Great Lakes using regression and Bayesian inference techniques, taking population, sex ratio, life cycle and distribution of lampreys into consideration.
+- Discovered that a higher male-to-female sex ratio of lampreys is associated with a linear decrease in the populations of both lake whitefish and rainbow smelt.
+- Developed two Gaussian models to analyze time-series data on Michigan Lake’s bottom water temperature and metamorphosis incidents to track trends over time.
+- Investigated the impact of bottom water temperature on lamprey metamorphosis incidents by integrating logistic growth and thermal models and proposed a mathematical function to describe the relationship. 
+- Applied a sinusoidal model to assess the effects of various factors, including pathogens, water pH, bile acid, and fish parasites other than lampreys, on the changing sex ratio of lampreys.
+
+
+#### HIC Industry Research Challenge 
+
+<div style="display: flex; justify-content: space-between;">
+  <div>Team Member</div>
+  <div>Nov. 2022</div>
+</div>
+
+- Employed SWOT, PEST and Porter’s Five Forces models to analyze the development trends in the skincare industry.
+- Evaluated the feasibility of local skincare investments in China by assessing the market potential, competitive landscape, regulatory environment, and consumer behavior.
+- Drafted a comprehensive analysis report that provided actionable insights to inform investment decisions.
+
+
+## **Professional Experience**
+
+#### Sinolink Securities Co., Ltd.
+
+<div style="display: flex; justify-content: space-between;">
+  <div>Investment Banking Department Intern</div>
+  <div>Jun. 2023-Sept. 2023</div>
+</div>
+
+- Participated in a refinancing project for a listed technology company, contributing to drafting documents such as the prospectus, underwriting agreement, and due diligence report, while reviewing the integrity records of the issuer and underwriter, and verifying data in response to inquiries.
+- Managed the reconciliation statements of the client company and its subsidiaries for the first half of 2023, checked the issuer’s large bank transaction control sheet, and verified chronological accounts.
+- Assisted in preparing a preliminary due diligence report for a client company:
+  - Researched successful IPO cases in the Shanghai, Shenzhen, and the Science and Technology Innovation Boards over the past three years.
+  - Calculated the differences between the IPO approval rate and the real IPO approval rate.
+  - Drafted an A-share IPO market analysis report.
+
+
+
+## **Skills**
+
+**Computer**: Proficient in R, Python, MATLAB, SAS, and Microsoft Office (Word, Excel and PowerPoint) <br>
+**Languages**: Native in Chinese, Proficient in English
+
+
+Go back to the [homepage](index.html).
+
+
+
+
+
+
+
+
+
+
+
+
+
+

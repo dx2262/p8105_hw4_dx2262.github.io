@@ -1,0 +1,39 @@
+---
+title: "Portfolio"
+output: html_document
+---
+
+
+```{r, echo=FALSE, out.width='20%', out.height='auto'}
+knitr::include_graphics("images/IMG541.jpg")
+```
+
+*For me, writing is like channeling a river. Through it, I come to sense the threads that connect myself, others, and the world. My spirit settles within these currents, and my affection rises and swells with their tide.* <br>
+
+In my free time, I enjoy writing. In the fall of 2024, I had the pleasure of taking two courses: *Writing Non-Fictional Narratives* and *Writing Poetry: A Beginning Workshop*. Both in-class and independent writing during these courses brought me great joy. You are welcome to browse and explore the [narration portfolio](https://docs.google.com/document/d/1nWG8zlecWp3A-_Rev-KSK5LO5y3_znjsxCxliDCcSjw/edit?tab=t.0) and [poetry portfolio](https://drive.google.com/file/d/1gmu9xOD28MSevUqhgCSfN7Hk-U8ETqNL/view?usp=sharing) I created for these classes.
+
+
+
+
+Go back to the [homepage](index.html).
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
